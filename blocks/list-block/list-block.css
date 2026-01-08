@@ -1,0 +1,54 @@
+.list-block > ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    grid-gap: 16px;
+}
+
+
+.list-block > ul > li {
+    background-color: var(--overlay-background-color);
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    /*box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 5px;
+    */
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+}
+
+.list-block > ul > li:hover {
+    box-shadow: rgba(0, 0, 0, 0.45) 0px 25px 20px -20px;
+}
+
+.list-block > ul > li .list-profile {
+    font-weight: bold;
+}
+
+.list-block > ul > li .list-age,
+.list-block > ul > li .list-salary {
+    font-size: 10px;
+    font-style: italic;
+}
+
+.list-block ul.lists-pagination {
+    padding: 50px 0px;
+    display: block;
+}
+
+.list-block ul.lists-pagination li {
+    padding: 10px;
+    border-radius: 0;
+    float: left;
+    margin: 0 5px;
+    font-size: 15px;
+}
+
+.list-block ul.lists-pagination li.selected {
+    background-color: dimgray;
+}
+
+.list-block ul.lists-pagination li.selected a {
+    color: white;
+}
