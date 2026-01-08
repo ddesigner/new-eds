@@ -1,4 +1,4 @@
-.list-block > ul {
+.list-block .players-list-container > ul {
     list-style: none;
     margin: 0;
     padding: 0;
@@ -8,19 +8,19 @@
 }
 
 
-.list-block > ul > li {
+.list-block .players-list-container > ul > li {
     background-color: var(--overlay-background-color); 
     border-radius: 5px;
     text-align: center;  
     border: solid #f1f1f1;
 }
  
-.list-block > ul > li .player-img {
+.list-block .players-list-container > ul > li .player-img {
     min-height: 200px;
     background: #f1f1f1;
   }
 
-  .list-block > ul > li .player-img  img {
+  .list-block .players-list-container > ul > li .player-img  img {
     width: 50%;       
     height: 200px;
     object-fit: cover;  
@@ -28,7 +28,7 @@
   }
   
 
-  .list-block > ul > li .player-details {
+  .list-block .players-list-container > ul > li .player-details {
     display: flex;              
     justify-content: space-between;  
     align-items: center;     
@@ -38,13 +38,27 @@
     border-bottom: 1px solid #ddd;
   }
    
-  .list-block > ul > li .player-details .label {
+  .list-block .players-list-container > ul > li .player-details .label {
     font-weight: bold;
     color: #333;
   }
    
-  .list-block > ul > li .player-details .value {
+  .list-block .players-list-container > ul > li .player-details .value {
     color: #007bff; 
     font-weight: 500;
+  }
+  
+  .list-block .players-list-container .pagination{
+    margin-top: 30px;
+    border-top: solid #ccc 1px;
+    padding-top: 20px;
+  }
+
+  .list-block .players-list-container .pagination .page-btn{
+    margin: 0 2px;
+  }
+
+  .list-block .players-list-container .pagination .page-btn.active{
+    background-color: var(--link-hover-color);
   }
   
