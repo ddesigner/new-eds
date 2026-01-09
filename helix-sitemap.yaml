@@ -1,0 +1,6 @@
+
+sitemaps:
+  main:
+    source: /query-index.json
+    destination: /sitemap.xml
+    lastmod: 2026-01-09
